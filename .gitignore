@@ -1,0 +1,10 @@
+node_modules/
+.svelte-kit/
+build/
+.env
+.haxelib/
+.toolchain/
+__pycache__/
+*.pyc
+.DS_Store
+bin/
